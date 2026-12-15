@@ -1,4 +1,6 @@
 import unittest 
+
+from calculator import add, subtract, multiply, divide, power ,percent
 from calculator import add, subtract, multiply, divide, power ,maximum
  
 class TestCalculator(unittest.TestCase): 
@@ -19,6 +21,8 @@ class TestCalculator(unittest.TestCase):
     def test_power(self): 
         self.assertEqual(power(2, 3), 8) 
         
+    def test_percent(self): 
+            self.assertEqual(percent(25, 200),12.5)
     def test_maximumr(self): 
             self.assertEqual(maximum([3, 9, ]),9) 
  
