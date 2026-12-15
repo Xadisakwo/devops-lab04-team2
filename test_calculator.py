@@ -34,7 +34,7 @@ class TestCalculator(unittest.TestCase):
     def test_percent(self): 
             self.assertEqual(percent(25, 200),12.5)
     def test_maximumr(self): 
-            self.assertEqual(maximum([3, 9, ]),9) 
+            self.assertEqual(maximum([3, 9, 4]),9) 
 
 if __name__ == "__main__": 
     unittest.main()
