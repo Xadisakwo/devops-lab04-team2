@@ -1,5 +1,8 @@
 import unittest 
 from calculator import add, subtract, multiply, divide, power ,modulo
+
+from calculator import add, subtract, multiply, divide, power ,maximum
+
  
 class TestCalculator(unittest.TestCase): 
     def test_add(self): 
@@ -21,5 +24,10 @@ class TestCalculator(unittest.TestCase):
 
     def test_modulo(self):
         self.assertEqual(modulo(7, 3), 1) 
+
+        
+    def test_maximumr(self): 
+            self.assertEqual(maximum([3, 9, ]),9) 
+
 if __name__ == "__main__": 
     unittest.main()
