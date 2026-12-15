@@ -15,7 +15,14 @@ def divide(a, b):
 def power(a, b): 
     return a ** b 
 
+<<<<<<< HEAD
 def modulo(a, b):
     if b == 0:
         raise ValueError("ห้ามหารด้วยศูนย์")
     return a % b
+=======
+def maximum(numbers):
+    if len(numbers) == 0:
+       raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return max(numbers)
+>>>>>>> e6cd3e56e7bc1f630bf2f2071151d93561024c37
