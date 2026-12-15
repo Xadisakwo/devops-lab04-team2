@@ -19,7 +19,15 @@ def modulo(a, b):
     if b == 0:
         raise ValueError("ห้ามหารด้วยศูนย์")
     return a % b
+def average(numbers): 
+    if len(numbers) == 0: 
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว") 
+    return sum(numbers) / len(numbers) 
 
+def percent(part, whole):
+    if whole == 0:
+        raise ValueError("whole ต้องไม่เป็น 0")
+    return part / whole * 100
 def maximum(numbers):
     if len(numbers) == 0:
        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
