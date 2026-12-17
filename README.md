@@ -1,8 +1,7 @@
-<<<<<<< HEAD
 # DevOps Lab 04 - Team Calculator
-=======
 
 ชื่อทีม: Cloud Cats
+ชื่อทีม: Pipeline Pirates
 
 ## วิธีทำงานของทีม
 
