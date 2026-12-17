@@ -2,7 +2,7 @@
 # DevOps Lab 04 - Team Calculator
 =======
 
-ชื่อทีม: (team2 eiei)
+ชื่อทีม: Cloud Cats
 
 ## วิธีทำงานของทีม
 
